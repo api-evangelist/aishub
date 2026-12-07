@@ -85,7 +85,20 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Aishub Agentic Access](https://apis.io/agentic-access/aishub/aishub-agentic-access/)
+- [AISHub Agentic Access](https://apis.io/agentic-access/aishub/aishub-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [Station](https://apis.io/schemas/aishub/aishub-station/)
+- [VesselPosition](https://apis.io/schemas/aishub/aishub-vessel-position/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aishub Context](https://apis.io/jsonld/aishub/aishub-context/)
 
 #### Collections (2)
 
@@ -94,29 +107,35 @@ Postman and Open Collection request collections.
 - [AISHub Web Service Stations API](https://apis.io/collections/aishub/open-aishub-stations-api/)
 - [AISHub Web Service Stations Vessel Positions API](https://apis.io/collections/aishub/open-aishub-vessel-positions-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AISHub API Rules](https://apis.io/rules/aishub/aishub-rules/)
+
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aishub Domain Security](https://apis.io/security/aishub/aishub-domain-security/)
+- [AISHub Domain Security](https://apis.io/security/aishub/aishub-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Aishub Plans Pricing](https://apis.io/plans/aishub/aishub-plans-pricing/)
+- [AISHub Plans Pricing](https://apis.io/plans/aishub/aishub-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Aishub Rate Limits](https://apis.io/rate-limits/aishub/aishub-rate-limits/)
+- [AISHub Rate Limits](https://apis.io/rate-limits/aishub/aishub-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Aishub Finops](https://apis.io/finops/aishub/aishub-finops/)
+- [AISHub Finops](https://apis.io/finops/aishub/aishub-finops/)
 
 ## Where to find this API
 
@@ -125,10 +144,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.aishub.net/)
 - [Documentation](https://www.aishub.net/api)
 - [Sign up](https://www.aishub.net/join-us)
+- [Terms of service](https://www.aishub.net/terms)
+- [Privacy policy](https://www.aishub.net/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 24.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 24.9** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -139,7 +160,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 20.2 |
 | Access clarity | 18.4 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 17.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -162,6 +183,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
