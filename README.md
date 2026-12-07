@@ -144,6 +144,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.aishub.net/)
 - [Documentation](https://www.aishub.net/api)
 - [Sign up](https://www.aishub.net/join-us)
+- [Support](https://www.aishub.net/contact)
 - [Terms of service](https://www.aishub.net/terms)
 - [Privacy policy](https://www.aishub.net/privacy)
 
